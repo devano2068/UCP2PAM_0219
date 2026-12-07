@@ -1,0 +1,37 @@
+package com.devano.ternaku.data.remote
+
+import com.devano.ternaku.data.local.TokenManager
+import okhttp3.OkHttpClient
+import okhttp3.logging.HttpLoggingInterceptor
+import retrofit2.Retrofit
+import retrofit2.converter.gson.GsonConverterFactory
+
+object RetrofitClient {
+
+    // Emulator: 10.0.2.2. HP fisik: ganti dengan IP laptop, mis. http://192.168.1.10:3000/api/v1/
+    private const val BASE_URL = "http://10.0.2.2:3000/api/v1/"
+
+    fun create(tokenManager: TokenManager): ApiService {
+        val logging = HttpLoggingInterceptor().apply {
+            level = HttpLoggingInterceptor.Level.BODY
+        }
+
+        val client = OkHttpClient.Builder()
+            .addInterceptor { chain ->
+                val builder = chain.request().newBuilder()
+                tokenManager.getToken()?.let {
+                    builder.addHeader("Authorization", "Bearer $it")
+                }
+                chain.proceed(builder.build())
+            }
+            .addInterceptor(logging)
+            .build()
+
+        return Retrofit.Builder()
+            .baseUrl(BASE_URL)
+            .client(client)
+            .addConverterFactory(GsonConverterFactory.create())
+            .build()
+            .create(ApiService::class.java)
+    }
+}
