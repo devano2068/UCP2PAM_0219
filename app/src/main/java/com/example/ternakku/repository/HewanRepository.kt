@@ -1,8 +1,8 @@
-package com.devano.ternaku.data.repository
+package com.example.ternakku.data.repository
 
-import com.devano.ternaku.data.model.HewanRequest
-import com.devano.ternaku.data.remote.ApiService
-import com.devano.ternaku.data.safeCall
+import com.example.ternakku.data.model.HewanRequest
+import com.example.ternakku.data.remote.ApiService
+import com.example.ternakku.data.safeCall
 
 class HewanRepository(private val api: ApiService) {
 

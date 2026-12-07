@@ -1,4 +1,4 @@
-package com.devano.ternaku.data
+package com.example.ternakku.data
 
 import org.json.JSONObject
 import retrofit2.Response

@@ -1,9 +1,9 @@
 package com.example.ternakku
 
 import android.app.Application
-import com.devano.ternaku.data.local.TokenManager
-import com.devano.ternaku.data.remote.ApiService
-import com.devano.ternaku.data.remote.RetrofitClient
+import com.example.ternakku.data.local.TokenManager
+import com.example.ternakku.data.remote.ApiService
+import com.example.ternakku.data.remote.RetrofitClient
 
 class TernakApp : Application() {
 

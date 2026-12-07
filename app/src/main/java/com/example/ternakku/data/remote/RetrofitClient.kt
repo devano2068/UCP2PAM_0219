@@ -1,6 +1,6 @@
-package com.devano.ternaku.data.remote
+package com.example.ternakku.data.remote
 
-import com.devano.ternaku.data.local.TokenManager
+import com.example.ternakku.data.local.TokenManager
 import okhttp3.OkHttpClient
 import okhttp3.logging.HttpLoggingInterceptor
 import retrofit2.Retrofit

@@ -1,4 +1,4 @@
-package com.devano.ternaku.data.local
+package com.example.ternakku.data.local
 
 import android.content.Context
 

@@ -1,6 +1,6 @@
-package com.devano.ternaku.data.remote
+package com.example.ternakku.data.remote
 
-import com.devano.ternaku.data.model.*
+import com.example.ternakku.data.model.*
 import retrofit2.Response
 import retrofit2.http.*
 

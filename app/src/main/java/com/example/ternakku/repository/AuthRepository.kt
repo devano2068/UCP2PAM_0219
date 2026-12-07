@@ -1,10 +1,10 @@
-package com.devano.ternaku.data.repository
+package com.example.ternakku.data.repository
 
-import com.devano.ternaku.data.Resource
-import com.devano.ternaku.data.local.TokenManager
-import com.devano.ternaku.data.model.*
-import com.devano.ternaku.data.remote.ApiService
-import com.devano.ternaku.data.safeCall
+import com.example.ternakku.data.Resource
+import com.example.ternakku.data.local.TokenManager
+import com.example.ternakku.data.model.*
+import com.example.ternakku.data.remote.ApiService
+import com.example.ternakku.data.safeCall
 
 class AuthRepository(
     private val api: ApiService,
