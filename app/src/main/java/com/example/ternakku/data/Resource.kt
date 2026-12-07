@@ -12,7 +12,7 @@ sealed class Resource<out T> {
 fun <T> Response<T>.errorMessage(): String = try {
     JSONObject(errorBody()?.string() ?: "").optString("message", "Terjadi kesalahan")
 } catch (e: Exception) {
-    "Terjadi kesalahan (kode $${code()})"
+    "Terjadi kesalahan (kode ${code()})"
 }
 
 suspend fun <T> safeCall(call: suspend () -> Response<T>): Resource<T> = try {

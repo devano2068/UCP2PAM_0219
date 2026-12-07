@@ -1,4 +1,4 @@
-package com.devano.ternaku
+package com.example.ternakku
 
 import android.app.Application
 import com.devano.ternaku.data.local.TokenManager
